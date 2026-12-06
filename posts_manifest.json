@@ -1,10 +1,10 @@
 {
-  "version": 15,
-  "updatedAt": "2026-12-06",
+  "version": 16,
+  "updatedAt": "2026-12-07",
   "postsCount": 423,
   "wordsCount": 4035,
-  "postsSha256": "2e47de7d4b372384846d85d5d1902c66b50a3090a59ead1ebe6afb9e9921a241",
-  "wordsSha256": "5a133ab29f2d28bf920c067c853a09513a81359b4f1982818fcb759d3ef3760f",
+  "postsSha256": "79420c7f20fdbf934e17ece107abff3fc222031b7849df91ead4730ab424ffca",
+  "wordsSha256": "c667e0aa5aafcb7f664bc037398dfa4ecac7c12f0742b63c3ba0f011e195cb3c",
   "postsPackUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/packs/posts_pack_live.json",
   "wordsPackUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/packs/words_pack_live.json"
 }
