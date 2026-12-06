@@ -1,52 +1,52 @@
 {
   "packageName": "dev.mochi.shu",
-  "versionCode": 11,
-  "versionName": "0.3.6",
-  "apkUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.6.apk",
-  "sha256": "52175056baf33975d0ea536e00900750568f1c05abeeb93230655e0f954f34f4",
-  "apkBytes": 55228177,
-  "changelog": "Mochi Shu 0.3.6: обновление постов, словаря и улучшений чтения.",
+  "versionCode": 12,
+  "versionName": "0.3.7",
+  "apkUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.7.apk",
+  "sha256": "d88a16ed968111803d4a7755be3d146f52ac03d29a29276a308d0646ab3f7b0e",
+  "apkBytes": 55276499,
+  "changelog": "Mochi Shu 0.3.7: обновление постов, словаря и улучшений чтения.",
   "publishedAt": "2026-12-06",
   "deltas": [
+    {
+      "fromVersionCode": 11,
+      "fromVersionName": "0.3.6",
+      "fromSha256": "52175056baf33975d0ea536e00900750568f1c05abeeb93230655e0f954f34f4",
+      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.6-to-0.3.7.mpatch",
+      "patchSha256": "0230a81dee83877286e5201f5cd98c301a2dd734a6a4be0e7687b961701ea512",
+      "patchBytes": 3407362
+    },
     {
       "fromVersionCode": 10,
       "fromVersionName": "0.3.5",
       "fromSha256": "2281ccbf28c220f71b0e87d3f84ed7bd0d13a025ac394b1837e4d9f19e7fde91",
-      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.5-to-0.3.6.mpatch",
-      "patchSha256": "e58300902051393e02e9c62478d15df8909f11f0bfe6a69d0e33e2daf4badca2",
-      "patchBytes": 1846553
+      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.5-to-0.3.7.mpatch",
+      "patchSha256": "7672f1d44b0a426ca726a5454ecbdaea6da169aedcd83d7718086b91dc31f6fb",
+      "patchBytes": 3407761
     },
     {
       "fromVersionCode": 9,
       "fromVersionName": "0.3.4",
       "fromSha256": "25ce782fb5d7a0b238cb1dc7b507ed9a5591a15a25acbc30abb26cc501306a50",
-      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.4-to-0.3.6.mpatch",
-      "patchSha256": "36390b84149ba1122992e9dba386a1645666123cbc80dc4de72481d240063036",
-      "patchBytes": 3357676
+      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.4-to-0.3.7.mpatch",
+      "patchSha256": "f9bf964bd43ba6d22e09033bfdd4f1e556fe5efc86b721c5b755d0b347bae484",
+      "patchBytes": 3407713
     },
     {
       "fromVersionCode": 8,
       "fromVersionName": "0.3.3",
       "fromSha256": "aad2f5d96e599f17d271bbc81468ba52383561221967881227cb9871eccb4a93",
-      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.3-to-0.3.6.mpatch",
-      "patchSha256": "deca596b7f712969d19005c6e039e5475a75f0132b6f8b4e46cb3a852c4cd57c",
-      "patchBytes": 3357652
+      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.3-to-0.3.7.mpatch",
+      "patchSha256": "b608e764d7339c5a08f2189c7b4b8fa4fa206f38b7e4c995362062e9ab2f192e",
+      "patchBytes": 3407684
     },
     {
       "fromVersionCode": 7,
       "fromVersionName": "0.3.2",
       "fromSha256": "998ad7903096f329d6d567f7d34af6ed06792cee962bb7c38fbcb3cc579169ab",
-      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.2-to-0.3.6.mpatch",
-      "patchSha256": "be2252b56122de7f2fc9e1d04dc82e57e56cc56adc037ca147122c5c0cdb7831",
-      "patchBytes": 3357652
-    },
-    {
-      "fromVersionCode": 6,
-      "fromVersionName": "0.3.1",
-      "fromSha256": "944bf796362adbd771dea59647f121057155d066106fcf9960d44f9530c491de",
-      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.1-to-0.3.6.mpatch",
-      "patchSha256": "6d99f23573a6017b9b84581d9b3edc195a6b912fcdc980cb9b402201a05de415",
-      "patchBytes": 3357676
+      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.2-to-0.3.7.mpatch",
+      "patchSha256": "d274ce7d8713862be98d8e87bacb9bf2a0e743728697194192299a838273cc74",
+      "patchBytes": 3407683
     }
   ]
 }
