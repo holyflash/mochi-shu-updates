@@ -1,52 +1,52 @@
 {
   "packageName": "dev.mochi.shu",
-  "versionCode": 13,
-  "versionName": "0.3.8",
-  "apkUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.8.apk",
-  "sha256": "7602d9dec5ee4a05aea8ce5f78018bd88cd33d7b23de63a83f4d7a6be144307c",
-  "apkBytes": 55293027,
-  "changelog": "Mochi Shu 0.3.8: обновление постов, словаря и улучшений чтения.",
-  "publishedAt": "2026-12-07",
+  "versionCode": 14,
+  "versionName": "0.3.9",
+  "apkUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.9.apk",
+  "sha256": "1ab93fdf81dc041740d9ae3add4d123dba3bfaacefe4528d0d824324ba87c2ed",
+  "apkBytes": 75445008,
+  "changelog": "Mochi Shu 0.3.9: обновление постов, словаря и улучшений чтения.",
+  "publishedAt": "2026-12-08",
   "deltas": [
+    {
+      "fromVersionCode": 13,
+      "fromVersionName": "0.3.8",
+      "fromSha256": "7602d9dec5ee4a05aea8ce5f78018bd88cd33d7b23de63a83f4d7a6be144307c",
+      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.8-to-0.3.9.mpatch",
+      "patchSha256": "457d07e83267a69409bbda402b23450c662e677613f09f028e08753d30ed1592",
+      "patchBytes": 22389328
+    },
     {
       "fromVersionCode": 12,
       "fromVersionName": "0.3.7",
       "fromSha256": "d88a16ed968111803d4a7755be3d146f52ac03d29a29276a308d0646ab3f7b0e",
-      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.7-to-0.3.8.mpatch",
-      "patchSha256": "e4fa9ae79a20b2441f99a9d4fb75d3d9f7e6737a383b38a222bcba63d3cf5503",
-      "patchBytes": 1859111
+      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.7-to-0.3.9.mpatch",
+      "patchSha256": "b295813a036e6c7a49554967de4fad7c182d387ef1f562e8322ae31dec0a6e7e",
+      "patchBytes": 22389330
     },
     {
       "fromVersionCode": 11,
       "fromVersionName": "0.3.6",
       "fromSha256": "52175056baf33975d0ea536e00900750568f1c05abeeb93230655e0f954f34f4",
-      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.6-to-0.3.8.mpatch",
-      "patchSha256": "c19fb6cecc1b16ee85f21b7209b5060e90357bb99d93f95def3412ef0518e502",
-      "patchBytes": 3418489
+      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.6-to-0.3.9.mpatch",
+      "patchSha256": "e8a87b050b15333cf3837f79e808355cb31e6845ca3e7e9e0900271d6b9f1cd7",
+      "patchBytes": 23948676
     },
     {
       "fromVersionCode": 10,
       "fromVersionName": "0.3.5",
       "fromSha256": "2281ccbf28c220f71b0e87d3f84ed7bd0d13a025ac394b1837e4d9f19e7fde91",
-      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.5-to-0.3.8.mpatch",
-      "patchSha256": "7c8927f654d09ac257f5f6d91853868c18e6f6e8d4ba0339c5014954e0f68c64",
-      "patchBytes": 3418489
+      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.5-to-0.3.9.mpatch",
+      "patchSha256": "91f3626bf8c56f7c0d6d0bf420a8b30ff563ee9dedfbf096bbf14933df961003",
+      "patchBytes": 23948676
     },
     {
       "fromVersionCode": 9,
       "fromVersionName": "0.3.4",
       "fromSha256": "25ce782fb5d7a0b238cb1dc7b507ed9a5591a15a25acbc30abb26cc501306a50",
-      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.4-to-0.3.8.mpatch",
-      "patchSha256": "3838d653bfecba6a77c375e1805e7cac1f68acf7003803d9f8c5d420214d22bd",
-      "patchBytes": 3418469
-    },
-    {
-      "fromVersionCode": 8,
-      "fromVersionName": "0.3.3",
-      "fromSha256": "aad2f5d96e599f17d271bbc81468ba52383561221967881227cb9871eccb4a93",
-      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.3-to-0.3.8.mpatch",
-      "patchSha256": "02cbfba109765a998463e2015182eef9a04b2c325c83fafb03e85a658da93c5f",
-      "patchBytes": 3418469
+      "patchUrl": "https://raw.githubusercontent.com/holyflash/mochi-shu-updates/main/apk/MochiShu-0.3.4-to-0.3.9.mpatch",
+      "patchSha256": "439387ea0b565e931cf32b898124f297cb39329d6b1c5f8b694560b293a47e9d",
+      "patchBytes": 23948645
     }
   ]
 }
